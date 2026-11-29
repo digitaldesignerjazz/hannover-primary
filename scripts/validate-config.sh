@@ -57,7 +57,7 @@ peers = [
     if line.strip() and not line.strip().startswith("#")
 ]
 assert merged["PrivateKey"] == base["PrivateKey"].lower()
-assert merged["NodeInfo"]["name"] == "hannover-primary"
+assert merged["NodeInfo"]["name"] == "Sven-Node"
 assert merged["NodeInfo"]["location"] == "Hannover/DE"
 assert merged["AdminListen"] == "unix:///var/run/yggdrasil/yggdrasil.sock"
 assert merged["IfName"] == "ygg0"

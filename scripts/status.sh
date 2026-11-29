@@ -70,9 +70,10 @@ fi
 
 self_file=$(mktemp)
 peers_file=$(mktemp)
+# Invoked via trap; ShellCheck 0.11 does not count that as a call
+# when the script later exits with a variable status (SC2329).
+# shellcheck disable=SC2329
 cleanup() {
-  # Invoked via trap; shellcheck cannot see that call.
-  # shellcheck disable=SC2317
   rm -f "$self_file" "$peers_file"
 }
 trap cleanup EXIT

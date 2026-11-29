@@ -95,8 +95,8 @@ def check_overlay(overlay: dict, path: Path) -> None:
     nodeinfo = overlay["NodeInfo"]
     if not isinstance(nodeinfo, dict):
         raise ConfigError(f"{path} NodeInfo must be an object")
-    if nodeinfo.get("name") != "hannover-primary":
-        raise ConfigError(f"{path} NodeInfo.name must be hannover-primary")
+    if nodeinfo.get("name") != "Sven-Node":
+        raise ConfigError(f"{path} NodeInfo.name must be Sven-Node")
     if nodeinfo.get("location") != "Hannover/DE":
         raise ConfigError(f"{path} NodeInfo.location must be Hannover/DE")
     if not isinstance(overlay["Listen"], list):

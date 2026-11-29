@@ -13,7 +13,7 @@ $identity = @{ PrivateKey = ('ab' * 64) }
 $json = ConvertTo-WindowsNodeConfig -Overlay $overlay -Peers $peers -Identity $identity
 $doc = $json | ConvertFrom-Json
 
-if ($doc.NodeInfo.name -ne 'hannover-primary') { throw 'name' }
+if ($doc.NodeInfo.name -ne 'Sven-Node') { throw 'name' }
 if ($doc.NodeInfo.location -ne 'Hannover/DE') { throw 'location' }
 if ($doc.AdminListen -ne 'tcp://localhost:9001') { throw 'admin' }
 if ($doc.IfName -ne 'Yggdrasil') { throw 'ifname' }
