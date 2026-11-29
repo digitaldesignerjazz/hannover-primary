@@ -117,8 +117,8 @@ function Read-NodeOverlay {
         throw "overlay.json must not contain PrivateKey"
     }
     $overlay = $text | ConvertFrom-Json
-    if ($overlay.NodeInfo.name -ne 'hannover-primary') {
-        throw 'overlay.json NodeInfo.name must be hannover-primary'
+    if ($overlay.NodeInfo.name -ne 'Sven-Node') {
+        throw 'overlay.json NodeInfo.name must be Sven-Node'
     }
     if ($overlay.NodeInfo.location -ne 'Hannover/DE') {
         throw 'overlay.json NodeInfo.location must be Hannover/DE'

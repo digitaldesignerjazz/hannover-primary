@@ -5,7 +5,7 @@
   "IfMTU": 65535,
   "NodeInfoPrivacy": false,
   "NodeInfo": {
-    "name": "hannover-primary",
+    "name": "Sven-Node",
     "location": "Hannover/DE"
   },
   "AllowedPublicKeys": [],

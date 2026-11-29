@@ -48,7 +48,7 @@ class MergeTests(unittest.TestCase):
     def test_preserves_private_key_and_applies_overlay(self) -> None:
         merged = merge_config.merge(self.base, self.overlay, self.peers)
         self.assertEqual(merged["PrivateKey"], private_key())
-        self.assertEqual(merged["NodeInfo"]["name"], "hannover-primary")
+        self.assertEqual(merged["NodeInfo"]["name"], "Sven-Node")
         self.assertEqual(merged["NodeInfo"]["location"], "Hannover/DE")
         self.assertEqual(merged["Peers"], self.peers)
         self.assertEqual(merged["IfName"], "ygg0")

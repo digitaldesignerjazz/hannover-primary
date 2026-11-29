@@ -87,7 +87,7 @@ Der installierende Benutzer wird der Gruppe `yggdrasil` hinzugefügt. Die Mitgli
 
 | Feld | Wert | Bedeutung |
 | --- | --- | --- |
-| `NodeInfo.name` | `hannover-primary` | Name, den andere Knoten abfragen können |
+| `NodeInfo.name` | `Sven-Node` | Name, den andere Knoten abfragen können |
 | `NodeInfo.location` | `Hannover/DE` | Standort im NodeInfo |
 | `IfName` | `ygg0` | Fester Name der TUN-Schnittstelle |
 | `IfMTU` | `65535` | Linux-Standard der aktuellen Version |
